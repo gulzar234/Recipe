@@ -102,6 +102,10 @@ npx serve .
 3. Нажмите на карточку, чтобы открыть полный рецепт.
 4. Нажмите на логотип **FINDTOEAT**, чтобы вернуться на главную.
 
+## 🌍 Макет Figma и Презентация
+
+Figma: https://www.figma.com/design/MbxmVGIOU5JgudjuK639dB/Web-recipe-book--Community-?node-id=31-3276&t=BrPkg81BioDt2h5X-1
+Presentation: https://drive.google.com/file/d/1aP8WRTSZHNQmQozz2ZdZXBH7HDAa9Jzg/view?usp=sharing
 
 ## 📄 Лицензия
 
